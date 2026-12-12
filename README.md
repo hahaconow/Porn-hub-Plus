@@ -1,6 +1,6 @@
 # Porn-hub-Plus
 For free Porn Plus
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
